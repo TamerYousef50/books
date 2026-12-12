@@ -1,0 +1,43 @@
+name: fix-cta
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace CTA label
+        run: |
+          python3 - <<'PY'
+          import sys
+          path = 'en/index.html'
+          old = "Message us on our page and we'll send the link right away"
+          new = "Message us for the link"
+          text = open(path, encoding='utf-8').read()
+          count = text.count(old)
+          print('old string occurrences:', count)
+          if count != 4:
+              print('expected exactly 4, not committing')
+              sys.exit(1)
+          text = text.replace(old, new)
+          print('new length:', len(text))
+          if len(text) != 45272:
+              print('unexpected length, not writing')
+              sys.exit(1)
+          with open(path, 'w', encoding='utf-8', newline='') as f:
+              f.write(text)
+          print('file updated')
+          PY
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add en/index.html
+          git commit -m "Shorten English Messenger button label"
+          git push
