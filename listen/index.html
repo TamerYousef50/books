@@ -15,13 +15,14 @@
   ol.letters { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr; gap:10px; }
   @media (min-width:520px) { ol.letters { grid-template-columns:1fr 1fr; } }
   @media (min-width:840px) { ol.letters { grid-template-columns:1fr 1fr 1fr; } }
-  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:12px 12px 10px; display:grid; grid-template-columns:auto auto 1fr; align-items:center; gap:6px 10px; }
-  .n { font-size:.78rem; color:var(--gold); font-weight:700; }
-  .glyph { font-size:2.4rem; line-height:1.1; color:var(--navy); min-width:1.6em; text-align:center; }
-  .names { display:flex; flex-direction:column; gap:2px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:12px; }
+  .row { display:flex; align-items:center; gap:12px; }
+  .glyph { font-size:2.3rem; line-height:1.15; color:var(--navy); min-width:1.4em; text-align:center; }
+  .names { flex:1; display:flex; flex-direction:column; gap:2px; text-align:right; }
   .ar { font-size:1.06rem; font-weight:600; }
-  .en { font-size:.8rem; color:var(--muted); }
-  audio { grid-column:1 / -1; width:100%; height:34px; margin-top:4px; }
+  .en { font-size:.8rem; color:var(--muted); text-align:right; }
+  .n { font-size:.8rem; color:var(--gold); font-weight:700; min-width:1.5em; text-align:left; }
+  audio { display:block; width:100%; height:34px; margin-top:8px; }
   footer { padding:18px 16px 34px; text-align:center; font-size:.82rem; color:var(--muted); }
   footer a { color:var(--navy); text-decoration:none; border-bottom:1px solid var(--gold); }
 </style>
@@ -34,171 +35,227 @@
 <main>
   <ol class="letters">
     <li class="card">
-      <span class="n">١</span>
-      <span class="glyph">ب</span>
-      <span class="names"><span class="ar">الباء</span><span class="en" dir="ltr">Baa</span></span>
+      <div class="row">
+        <span class="glyph">ب</span>
+        <div class="names"><span class="ar">الباء</span><span class="en" dir="ltr">Baa</span></div>
+        <span class="n">١</span>
+      </div>
       <audio controls preload="none" src="baa.mp3" aria-label="نطق حرف الباء"></audio>
     </li>
     <li class="card">
-      <span class="n">٢</span>
-      <span class="glyph">ت</span>
-      <span class="names"><span class="ar">التاء</span><span class="en" dir="ltr">Taa</span></span>
+      <div class="row">
+        <span class="glyph">ت</span>
+        <div class="names"><span class="ar">التاء</span><span class="en" dir="ltr">Taa</span></div>
+        <span class="n">٢</span>
+      </div>
       <audio controls preload="none" src="taa.mp3" aria-label="نطق حرف التاء"></audio>
     </li>
     <li class="card">
-      <span class="n">٣</span>
-      <span class="glyph">ث</span>
-      <span class="names"><span class="ar">الثاء</span><span class="en" dir="ltr">Thaa</span></span>
+      <div class="row">
+        <span class="glyph">ث</span>
+        <div class="names"><span class="ar">الثاء</span><span class="en" dir="ltr">Thaa</span></div>
+        <span class="n">٣</span>
+      </div>
       <audio controls preload="none" src="thaa.mp3" aria-label="نطق حرف الثاء"></audio>
     </li>
     <li class="card">
-      <span class="n">٤</span>
-      <span class="glyph">ن</span>
-      <span class="names"><span class="ar">النون</span><span class="en" dir="ltr">Noon</span></span>
+      <div class="row">
+        <span class="glyph">ن</span>
+        <div class="names"><span class="ar">النون</span><span class="en" dir="ltr">Noon</span></div>
+        <span class="n">٤</span>
+      </div>
       <audio controls preload="none" src="noon.mp3" aria-label="نطق حرف النون"></audio>
     </li>
     <li class="card">
-      <span class="n">٥</span>
-      <span class="glyph">ي</span>
-      <span class="names"><span class="ar">الياء</span><span class="en" dir="ltr">Yaa</span></span>
+      <div class="row">
+        <span class="glyph">ي</span>
+        <div class="names"><span class="ar">الياء</span><span class="en" dir="ltr">Yaa</span></div>
+        <span class="n">٥</span>
+      </div>
       <audio controls preload="none" src="yaa.mp3" aria-label="نطق حرف الياء"></audio>
     </li>
     <li class="card">
-      <span class="n">٦</span>
-      <span class="glyph">ا</span>
-      <span class="names"><span class="ar">الألف</span><span class="en" dir="ltr">Alif</span></span>
+      <div class="row">
+        <span class="glyph">ا</span>
+        <div class="names"><span class="ar">الألف</span><span class="en" dir="ltr">Alif</span></div>
+        <span class="n">٦</span>
+      </div>
       <audio controls preload="none" src="alif.mp3" aria-label="نطق حرف الألف"></audio>
     </li>
     <li class="card">
-      <span class="n">٧</span>
-      <span class="glyph">د</span>
-      <span class="names"><span class="ar">الدال</span><span class="en" dir="ltr">Daal</span></span>
+      <div class="row">
+        <span class="glyph">د</span>
+        <div class="names"><span class="ar">الدال</span><span class="en" dir="ltr">Daal</span></div>
+        <span class="n">٧</span>
+      </div>
       <audio controls preload="none" src="daal.mp3" aria-label="نطق حرف الدال"></audio>
     </li>
     <li class="card">
-      <span class="n">٨</span>
-      <span class="glyph">ذ</span>
-      <span class="names"><span class="ar">الذال</span><span class="en" dir="ltr">Dhaal</span></span>
+      <div class="row">
+        <span class="glyph">ذ</span>
+        <div class="names"><span class="ar">الذال</span><span class="en" dir="ltr">Dhaal</span></div>
+        <span class="n">٨</span>
+      </div>
       <audio controls preload="none" src="dhaal.mp3" aria-label="نطق حرف الذال"></audio>
     </li>
     <li class="card">
-      <span class="n">٩</span>
-      <span class="glyph">ر</span>
-      <span class="names"><span class="ar">الراء</span><span class="en" dir="ltr">Raa</span></span>
+      <div class="row">
+        <span class="glyph">ر</span>
+        <div class="names"><span class="ar">الراء</span><span class="en" dir="ltr">Raa</span></div>
+        <span class="n">٩</span>
+      </div>
       <audio controls preload="none" src="raa.mp3" aria-label="نطق حرف الراء"></audio>
     </li>
     <li class="card">
-      <span class="n">١٠</span>
-      <span class="glyph">ز</span>
-      <span class="names"><span class="ar">الزاي</span><span class="en" dir="ltr">Zaay</span></span>
+      <div class="row">
+        <span class="glyph">ز</span>
+        <div class="names"><span class="ar">الزاي</span><span class="en" dir="ltr">Zaay</span></div>
+        <span class="n">١٠</span>
+      </div>
       <audio controls preload="none" src="zaay.mp3" aria-label="نطق حرف الزاي"></audio>
     </li>
     <li class="card">
-      <span class="n">١١</span>
-      <span class="glyph">و</span>
-      <span class="names"><span class="ar">الواو</span><span class="en" dir="ltr">Waaw</span></span>
+      <div class="row">
+        <span class="glyph">و</span>
+        <div class="names"><span class="ar">الواو</span><span class="en" dir="ltr">Waaw</span></div>
+        <span class="n">١١</span>
+      </div>
       <audio controls preload="none" src="waaw.mp3" aria-label="نطق حرف الواو"></audio>
     </li>
     <li class="card">
-      <span class="n">١٢</span>
-      <span class="glyph">ج</span>
-      <span class="names"><span class="ar">الجيم</span><span class="en" dir="ltr">Jeem</span></span>
+      <div class="row">
+        <span class="glyph">ج</span>
+        <div class="names"><span class="ar">الجيم</span><span class="en" dir="ltr">Jeem</span></div>
+        <span class="n">١٢</span>
+      </div>
       <audio controls preload="none" src="jeem.mp3" aria-label="نطق حرف الجيم"></audio>
     </li>
     <li class="card">
-      <span class="n">١٣</span>
-      <span class="glyph">ح</span>
-      <span class="names"><span class="ar">الحاء</span><span class="en" dir="ltr">Haa</span></span>
+      <div class="row">
+        <span class="glyph">ح</span>
+        <div class="names"><span class="ar">الحاء</span><span class="en" dir="ltr">Haa</span></div>
+        <span class="n">١٣</span>
+      </div>
       <audio controls preload="none" src="haa.mp3" aria-label="نطق حرف الحاء"></audio>
     </li>
     <li class="card">
-      <span class="n">١٤</span>
-      <span class="glyph">خ</span>
-      <span class="names"><span class="ar">الخاء</span><span class="en" dir="ltr">Khaa</span></span>
+      <div class="row">
+        <span class="glyph">خ</span>
+        <div class="names"><span class="ar">الخاء</span><span class="en" dir="ltr">Khaa</span></div>
+        <span class="n">١٤</span>
+      </div>
       <audio controls preload="none" src="khaa.mp3" aria-label="نطق حرف الخاء"></audio>
     </li>
     <li class="card">
-      <span class="n">١٥</span>
-      <span class="glyph">ع</span>
-      <span class="names"><span class="ar">العين</span><span class="en" dir="ltr">Ayn</span></span>
+      <div class="row">
+        <span class="glyph">ع</span>
+        <div class="names"><span class="ar">العين</span><span class="en" dir="ltr">Ayn</span></div>
+        <span class="n">١٥</span>
+      </div>
       <audio controls preload="none" src="ayn.mp3" aria-label="نطق حرف العين"></audio>
     </li>
     <li class="card">
-      <span class="n">١٦</span>
-      <span class="glyph">غ</span>
-      <span class="names"><span class="ar">الغين</span><span class="en" dir="ltr">Ghayn</span></span>
+      <div class="row">
+        <span class="glyph">غ</span>
+        <div class="names"><span class="ar">الغين</span><span class="en" dir="ltr">Ghayn</span></div>
+        <span class="n">١٦</span>
+      </div>
       <audio controls preload="none" src="ghayn.mp3" aria-label="نطق حرف الغين"></audio>
     </li>
     <li class="card">
-      <span class="n">١٧</span>
-      <span class="glyph">س</span>
-      <span class="names"><span class="ar">السين</span><span class="en" dir="ltr">Seen</span></span>
+      <div class="row">
+        <span class="glyph">س</span>
+        <div class="names"><span class="ar">السين</span><span class="en" dir="ltr">Seen</span></div>
+        <span class="n">١٧</span>
+      </div>
       <audio controls preload="none" src="seen.mp3" aria-label="نطق حرف السين"></audio>
     </li>
     <li class="card">
-      <span class="n">١٨</span>
-      <span class="glyph">ش</span>
-      <span class="names"><span class="ar">الشين</span><span class="en" dir="ltr">Sheen</span></span>
+      <div class="row">
+        <span class="glyph">ش</span>
+        <div class="names"><span class="ar">الشين</span><span class="en" dir="ltr">Sheen</span></div>
+        <span class="n">١٨</span>
+      </div>
       <audio controls preload="none" src="sheen.mp3" aria-label="نطق حرف الشين"></audio>
     </li>
     <li class="card">
-      <span class="n">١٩</span>
-      <span class="glyph">ص</span>
-      <span class="names"><span class="ar">الصاد</span><span class="en" dir="ltr">Saad</span></span>
+      <div class="row">
+        <span class="glyph">ص</span>
+        <div class="names"><span class="ar">الصاد</span><span class="en" dir="ltr">Saad</span></div>
+        <span class="n">١٩</span>
+      </div>
       <audio controls preload="none" src="saad.mp3" aria-label="نطق حرف الصاد"></audio>
     </li>
     <li class="card">
-      <span class="n">٢٠</span>
-      <span class="glyph">ض</span>
-      <span class="names"><span class="ar">الضاد</span><span class="en" dir="ltr">Daad</span></span>
+      <div class="row">
+        <span class="glyph">ض</span>
+        <div class="names"><span class="ar">الضاد</span><span class="en" dir="ltr">Daad</span></div>
+        <span class="n">٢٠</span>
+      </div>
       <audio controls preload="none" src="daad.mp3" aria-label="نطق حرف الضاد"></audio>
     </li>
     <li class="card">
-      <span class="n">٢١</span>
-      <span class="glyph">ط</span>
-      <span class="names"><span class="ar">الطاء</span><span class="en" dir="ltr">Taa (emphatic)</span></span>
+      <div class="row">
+        <span class="glyph">ط</span>
+        <div class="names"><span class="ar">الطاء</span><span class="en" dir="ltr">Taa (emphatic)</span></div>
+        <span class="n">٢١</span>
+      </div>
       <audio controls preload="none" src="taa-emphatic.mp3" aria-label="نطق حرف الطاء"></audio>
     </li>
     <li class="card">
-      <span class="n">٢٢</span>
-      <span class="glyph">ظ</span>
-      <span class="names"><span class="ar">الظاء</span><span class="en" dir="ltr">Dhaa</span></span>
+      <div class="row">
+        <span class="glyph">ظ</span>
+        <div class="names"><span class="ar">الظاء</span><span class="en" dir="ltr">Dhaa</span></div>
+        <span class="n">٢٢</span>
+      </div>
       <audio controls preload="none" src="dhaa.mp3" aria-label="نطق حرف الظاء"></audio>
     </li>
     <li class="card">
-      <span class="n">٢٣</span>
-      <span class="glyph">ف</span>
-      <span class="names"><span class="ar">الفاء</span><span class="en" dir="ltr">Faa</span></span>
+      <div class="row">
+        <span class="glyph">ف</span>
+        <div class="names"><span class="ar">الفاء</span><span class="en" dir="ltr">Faa</span></div>
+        <span class="n">٢٣</span>
+      </div>
       <audio controls preload="none" src="faa.mp3" aria-label="نطق حرف الفاء"></audio>
     </li>
     <li class="card">
-      <span class="n">٢٤</span>
-      <span class="glyph">ق</span>
-      <span class="names"><span class="ar">القاف</span><span class="en" dir="ltr">Qaaf</span></span>
+      <div class="row">
+        <span class="glyph">ق</span>
+        <div class="names"><span class="ar">القاف</span><span class="en" dir="ltr">Qaaf</span></div>
+        <span class="n">٢٤</span>
+      </div>
       <audio controls preload="none" src="qaaf.mp3" aria-label="نطق حرف القاف"></audio>
     </li>
     <li class="card">
-      <span class="n">٢٥</span>
-      <span class="glyph">ك</span>
-      <span class="names"><span class="ar">الكاف</span><span class="en" dir="ltr">Kaaf</span></span>
+      <div class="row">
+        <span class="glyph">ك</span>
+        <div class="names"><span class="ar">الكاف</span><span class="en" dir="ltr">Kaaf</span></div>
+        <span class="n">٢٥</span>
+      </div>
       <audio controls preload="none" src="kaaf.mp3" aria-label="نطق حرف الكاف"></audio>
     </li>
     <li class="card">
-      <span class="n">٢٦</span>
-      <span class="glyph">ل</span>
-      <span class="names"><span class="ar">اللام</span><span class="en" dir="ltr">Laam</span></span>
+      <div class="row">
+        <span class="glyph">ل</span>
+        <div class="names"><span class="ar">اللام</span><span class="en" dir="ltr">Laam</span></div>
+        <span class="n">٢٦</span>
+      </div>
       <audio controls preload="none" src="laam.mp3" aria-label="نطق حرف اللام"></audio>
     </li>
     <li class="card">
-      <span class="n">٢٧</span>
-      <span class="glyph">م</span>
-      <span class="names"><span class="ar">الميم</span><span class="en" dir="ltr">Meem</span></span>
+      <div class="row">
+        <span class="glyph">م</span>
+        <div class="names"><span class="ar">الميم</span><span class="en" dir="ltr">Meem</span></div>
+        <span class="n">٢٧</span>
+      </div>
       <audio controls preload="none" src="meem.mp3" aria-label="نطق حرف الميم"></audio>
     </li>
     <li class="card">
-      <span class="n">٢٨</span>
-      <span class="glyph">ه</span>
-      <span class="names"><span class="ar">الهاء</span><span class="en" dir="ltr">Haa (soft)</span></span>
+      <div class="row">
+        <span class="glyph">ه</span>
+        <div class="names"><span class="ar">الهاء</span><span class="en" dir="ltr">Haa (soft)</span></div>
+        <span class="n">٢٨</span>
+      </div>
       <audio controls preload="none" src="hah.mp3" aria-label="نطق حرف الهاء"></audio>
     </li>
   </ol>
